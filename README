@@ -1,0 +1,43 @@
+COE428 Lab 3: Sorting
+
+Summary
+This lab involved implementing and analyzing two sorting algorithms: InsertionSort and MergeSort. The implementations were modified to use the provided metrics framework to track the number of comparisons, swaps, and copies performed by each algorithm.
+
+Accomplishments
+- Implemented InsertionSort in `insertionSort.c`.
+- Implemented MergeSort in `mergeSort.c`.
+- Modified both implementations to use `myCompare`, `mySwap`, and `myCopy` for tracking metrics.
+- Tested both algorithms with various inputs to verify correctness and performance.
+
+Theoretical Analysis
+
+InsertionSort
+- Best Case (already sorted):
+  - Comparisons: \( O(n) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( 0 \)
+- Average Case (randomly ordered):
+  - Comparisons: \( O(n^2) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( O(n^2) \)
+- Worst Case (reverse sorted):
+  - Comparisons: \( O(n^2) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( O(n^2) \)
+
+MergeSort
+- Best Case:
+  - Comparisons: \( O(n \log n) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( O(n \log n) \)
+- Average Case:
+  - Comparisons: \( O(n \log n) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( O(n \log n) \)
+- Worst Case:
+  - Comparisons: \( O(n \log n) \)
+  - Swaps: \( 0 \)
+  - Copy operations: \( O(n \log n) \)
+
+Bugs and Issues
+- No known bugs or issues.
